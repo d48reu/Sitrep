@@ -26,7 +26,7 @@ A zero-input project command center for your terminal. Sitrep auto-reads GSD `.p
 ### Quick Install (Linux / macOS / WSL)
 
 ```bash
-git clone https://github.com/abreudataworks/Sitrep.git
+git clone https://github.com/d48reu/Sitrep.git
 cd Sitrep
 bash setup.sh
 ```
